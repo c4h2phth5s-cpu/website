@@ -31,3 +31,5 @@ header.top{position:sticky;top:0;z-index:50;height:112px;padding:0 4vw;box-sizin
 @media(max-width:1240px){.t-links a{padding:10px 13px}}
 @media(max-width:600px){.nav-tel span{display:none}.nav-tel{padding:0;width:44px;height:40px;justify-content:center;border:1px solid #d9d3c4;border-radius:2px;margin-right:8px}}
 .side{float:right;width:min(300px,38%);height:auto;border-radius:6px;margin:44px 0 24px 36px}@media(max-width:600px){.side{float:none;width:100%;max-height:320px;object-fit:cover;margin:32px 0 0}}
+@media(max-width:600px){.t-logo{gap:9px!important}.t-brand .t1{font-size:1.36rem!important;letter-spacing:.035em!important;line-height:1.05!important;white-space:nowrap}.t-brand .t2{display:block!important;font-size:.66rem!important;letter-spacing:.34em!important;margin:4px -.34em 0 0!important;line-height:1!important}}
+@media(max-width:374px){.t-logo{gap:3px!important}.t-brand .t1{font-size:1.12rem!important}.t-brand .t2{font-size:.58rem!important}}
